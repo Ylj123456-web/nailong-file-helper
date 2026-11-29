@@ -53,4 +53,6 @@ jobs:
           GH_REPO: ${{ github.repository }}
         run: |
           $files = @(Get-ChildItem release -File | ForEach-Object { $_.FullName })
+          gh release view $env:GITHUB_REF_NAME --json url 2>$null
+          if ($LASTEXITCODE -eq 0) { Write-Output 'Release already exists; keeping published downloads intact.'; exit 0 }
           gh release create $env:GITHUB_REF_NAME --verify-tag --title "Nailong File Helper $env:GITHUB_REF_NAME" --generate-notes @files

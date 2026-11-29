@@ -2,7 +2,7 @@
 from pathlib import Path
 import hashlib,re,shutil,zipfile
 root=Path(__file__).resolve().parents[1]
-version='.'.join(re.search(r'AssemblyVersion\("([\d.]+)"\)',(root/'src/Version.cs').read_text()).group(1).split('.')[:3])
+version='.'.join(re.search(r'AssemblyVersion\("([\d.]+)"\)',(root/'src/Version.cs').read_text(encoding='utf-8-sig')).group(1).split('.')[:3])
 prefix='Nailong-File-Helper-'+version
 release=root/'release';release.mkdir(exist_ok=True)
 app=root/'dist/DragonFileHelper.exe';setup=root/'dist/DragonFileHelper-Setup.exe'
