@@ -1,0 +1,1341 @@
+{
+  "source_file": "806c6019737d8898718b8a366640a24d.mp4",
+  "source_sha256": "43bdaf147e86cdc456003968453a2c5fd2287c8c522dbbc51e0658d75baac26e",
+  "source_fps": 59.99813846125207,
+  "artwork": "Actual filmed pixels extracted from user-supplied video; not official master assets or generated artwork.",
+  "cell_width": 224,
+  "cell_height": 272,
+  "columns": 5,
+  "sequences": {
+    "idle": {
+      "source_in": 1.8,
+      "source_out": 1.95,
+      "fps": 20,
+      "count": 1,
+      "source_bounds": [
+        [
+          146,
+          608,
+          162,
+          290
+        ]
+      ],
+      "matte_processing": "motion-compensated alpha stabilization; inward feather, no border",
+      "display_processing": "Mild interior bilateral cleanup and unsharp mask; alpha unchanged"
+    },
+    "point": {
+      "source_in": 5.5,
+      "source_out": 5.85,
+      "fps": 20,
+      "count": 7,
+      "source_bounds": [
+        [
+          120,
+          528,
+          238,
+          308
+        ],
+        [
+          118,
+          530,
+          243,
+          308
+        ],
+        [
+          116,
+          530,
+          245,
+          306
+        ],
+        [
+          114,
+          532,
+          244,
+          304
+        ],
+        [
+          110,
+          532,
+          243,
+          304
+        ],
+        [
+          110,
+          532,
+          239,
+          302
+        ],
+        [
+          108,
+          532,
+          240,
+          304
+        ]
+      ],
+      "matte_processing": "motion-compensated alpha stabilization; inward feather, no border",
+      "display_processing": "Mild interior bilateral cleanup and unsharp mask; alpha unchanged"
+    },
+    "mouth": {
+      "source_in": 13.65,
+      "source_out": 13.95,
+      "fps": 20,
+      "count": 6,
+      "source_bounds": [
+        [
+          76,
+          598,
+          162,
+          270
+        ],
+        [
+          74,
+          596,
+          164,
+          272
+        ],
+        [
+          74,
+          598,
+          162,
+          272
+        ],
+        [
+          74,
+          600,
+          164,
+          270
+        ],
+        [
+          74,
+          602,
+          164,
+          268
+        ],
+        [
+          74,
+          600,
+          164,
+          270
+        ]
+      ],
+      "matte_processing": "motion-compensated alpha stabilization; inward feather, no border",
+      "display_processing": "Mild interior bilateral cleanup and unsharp mask; alpha unchanged"
+    },
+    "eat": {
+      "source_in": 8.8,
+      "source_out": 9.15,
+      "fps": 20,
+      "count": 7,
+      "source_bounds": [
+        [
+          290,
+          704,
+          250,
+          214
+        ],
+        [
+          266,
+          704,
+          250,
+          210
+        ],
+        [
+          246,
+          700,
+          253,
+          214
+        ],
+        [
+          232,
+          700,
+          252,
+          216
+        ],
+        [
+          221,
+          700,
+          253,
+          218
+        ],
+        [
+          214,
+          698,
+          252,
+          222
+        ],
+        [
+          208,
+          696,
+          250,
+          230
+        ]
+      ],
+      "matte_processing": "motion-compensated alpha stabilization; inward feather, no border",
+      "display_processing": "Mild interior bilateral cleanup and unsharp mask; alpha unchanged"
+    },
+    "laugh": {
+      "source_in": 2.3,
+      "source_out": 5.02,
+      "fps": 20,
+      "count": 55,
+      "source_bounds": [
+        [
+          134,
+          618,
+          180,
+          280
+        ],
+        [
+          130,
+          608,
+          184,
+          290
+        ],
+        [
+          128,
+          598,
+          184,
+          296
+        ],
+        [
+          126,
+          590,
+          186,
+          302
+        ],
+        [
+          122,
+          588,
+          188,
+          300
+        ],
+        [
+          114,
+          582,
+          192,
+          300
+        ],
+        [
+          108,
+          578,
+          194,
+          300
+        ],
+        [
+          104,
+          574,
+          196,
+          300
+        ],
+        [
+          102,
+          570,
+          194,
+          300
+        ],
+        [
+          104,
+          570,
+          186,
+          296
+        ],
+        [
+          104,
+          572,
+          184,
+          294
+        ],
+        [
+          104,
+          570,
+          184,
+          296
+        ],
+        [
+          104,
+          568,
+          182,
+          298
+        ],
+        [
+          104,
+          566,
+          186,
+          300
+        ],
+        [
+          104,
+          566,
+          188,
+          300
+        ],
+        [
+          104,
+          570,
+          192,
+          296
+        ],
+        [
+          104,
+          574,
+          192,
+          294
+        ],
+        [
+          104,
+          576,
+          192,
+          292
+        ],
+        [
+          108,
+          574,
+          188,
+          294
+        ],
+        [
+          116,
+          574,
+          182,
+          296
+        ],
+        [
+          120,
+          580,
+          182,
+          292
+        ],
+        [
+          126,
+          583,
+          178,
+          293
+        ],
+        [
+          126,
+          590,
+          184,
+          286
+        ],
+        [
+          122,
+          588,
+          188,
+          290
+        ],
+        [
+          122,
+          586,
+          190,
+          292
+        ],
+        [
+          122,
+          584,
+          192,
+          294
+        ],
+        [
+          126,
+          586,
+          188,
+          292
+        ],
+        [
+          132,
+          586,
+          182,
+          292
+        ],
+        [
+          134,
+          582,
+          180,
+          294
+        ],
+        [
+          132,
+          574,
+          180,
+          300
+        ],
+        [
+          130,
+          572,
+          182,
+          298
+        ],
+        [
+          128,
+          572,
+          186,
+          296
+        ],
+        [
+          128,
+          570,
+          188,
+          298
+        ],
+        [
+          128,
+          564,
+          192,
+          302
+        ],
+        [
+          130,
+          562,
+          190,
+          304
+        ],
+        [
+          128,
+          562,
+          198,
+          304
+        ],
+        [
+          128,
+          564,
+          200,
+          302
+        ],
+        [
+          130,
+          566,
+          200,
+          298
+        ],
+        [
+          132,
+          566,
+          198,
+          298
+        ],
+        [
+          134,
+          559,
+          196,
+          301
+        ],
+        [
+          130,
+          556,
+          194,
+          302
+        ],
+        [
+          128,
+          554,
+          192,
+          300
+        ],
+        [
+          126,
+          566,
+          186,
+          284
+        ],
+        [
+          126,
+          576,
+          182,
+          272
+        ],
+        [
+          124,
+          577,
+          180,
+          269
+        ],
+        [
+          124,
+          582,
+          180,
+          264
+        ],
+        [
+          126,
+          588,
+          180,
+          258
+        ],
+        [
+          126,
+          590,
+          180,
+          254
+        ],
+        [
+          128,
+          595,
+          182,
+          247
+        ],
+        [
+          130,
+          602,
+          182,
+          240
+        ],
+        [
+          132,
+          608,
+          182,
+          234
+        ],
+        [
+          130,
+          606,
+          182,
+          232
+        ],
+        [
+          128,
+          601,
+          182,
+          239
+        ],
+        [
+          128,
+          586,
+          180,
+          252
+        ],
+        [
+          122,
+          542,
+          186,
+          294
+        ]
+      ],
+      "matte_processing": "motion-compensated alpha stabilization; inward feather, no border",
+      "display_processing": "Mild interior bilateral cleanup and unsharp mask; alpha unchanged"
+    },
+    "oops": {
+      "source_in": 1.8,
+      "source_out": 1.95,
+      "fps": 20,
+      "count": 1,
+      "source_bounds": [
+        [
+          146,
+          608,
+          162,
+          290
+        ]
+      ],
+      "matte_processing": "motion-compensated alpha stabilization; inward feather, no border",
+      "display_processing": "Mild interior bilateral cleanup and unsharp mask; alpha unchanged"
+    },
+    "crouch": {
+      "source_in": 15.4,
+      "source_out": 15.75,
+      "fps": 20,
+      "count": 7,
+      "source_bounds": [
+        [
+          96,
+          630,
+          162,
+          240
+        ],
+        [
+          96,
+          644,
+          162,
+          226
+        ],
+        [
+          98,
+          656,
+          166,
+          214
+        ],
+        [
+          98,
+          656,
+          166,
+          214
+        ],
+        [
+          96,
+          654,
+          172,
+          214
+        ],
+        [
+          100,
+          640,
+          174,
+          228
+        ],
+        [
+          110,
+          618,
+          160,
+          248
+        ]
+      ],
+      "matte_processing": "motion-compensated alpha stabilization; inward feather, no border",
+      "derived_effect": null,
+      "display_processing": "Mild interior bilateral cleanup and unsharp mask; alpha unchanged"
+    },
+    "run": {
+      "source_in": 15.85,
+      "source_out": 16.1,
+      "fps": 60,
+      "count": 30,
+      "source_bounds": [
+        [
+          122,
+          598,
+          120,
+          262
+        ],
+        [
+          134,
+          596,
+          121,
+          260
+        ],
+        [
+          134,
+          594,
+          162,
+          254
+        ],
+        [
+          136,
+          586,
+          172,
+          240
+        ],
+        [
+          153,
+          586,
+          171,
+          236
+        ],
+        [
+          166,
+          580,
+          182,
+          224
+        ]
+      ],
+      "matte_processing": "motion-compensated alpha stabilization; inward feather, no border",
+      "derived_effect": null,
+      "display_processing": "Mild interior bilateral cleanup and unsharp mask; alpha unchanged",
+      "interpolation": "Bidirectional optical-flow intermediate frames; run uses forward/reverse source-pose cycle to avoid mismatched endpoint silhouettes"
+    },
+    "chew": {
+      "source_in": 9.55,
+      "source_out": 10.4,
+      "fps": 20,
+      "count": 17,
+      "source_bounds": [
+        [
+          102,
+          588,
+          170,
+          277
+        ],
+        [
+          102,
+          588,
+          170,
+          278
+        ],
+        [
+          104,
+          590,
+          170,
+          275
+        ],
+        [
+          106,
+          590,
+          170,
+          276
+        ],
+        [
+          108,
+          592,
+          172,
+          275
+        ],
+        [
+          112,
+          594,
+          170,
+          276
+        ],
+        [
+          114,
+          596,
+          170,
+          274
+        ],
+        [
+          114,
+          596,
+          170,
+          274
+        ],
+        [
+          114,
+          593,
+          170,
+          277
+        ],
+        [
+          114,
+          596,
+          170,
+          274
+        ],
+        [
+          112,
+          596,
+          172,
+          274
+        ],
+        [
+          112,
+          596,
+          172,
+          274
+        ],
+        [
+          112,
+          596,
+          172,
+          276
+        ],
+        [
+          112,
+          596,
+          170,
+          276
+        ],
+        [
+          110,
+          596,
+          172,
+          276
+        ],
+        [
+          110,
+          596,
+          170,
+          276
+        ],
+        [
+          108,
+          598,
+          170,
+          274
+        ]
+      ],
+      "matte_processing": "motion-compensated alpha stabilization; inward feather, no border",
+      "derived_effect": "local cheek inflation from source pixels",
+      "display_processing": "Mild interior bilateral cleanup and unsharp mask; alpha unchanged"
+    },
+    "walk": {
+      "source_in": 0.9,
+      "source_out": 1.7,
+      "fps": 60,
+      "count": 48,
+      "source_bounds": [
+        [
+          102,
+          626,
+          154,
+          274
+        ],
+        [
+          104,
+          622,
+          154,
+          274
+        ],
+        [
+          106,
+          618,
+          154,
+          274
+        ],
+        [
+          108,
+          614,
+          156,
+          276
+        ],
+        [
+          110,
+          613,
+          160,
+          277
+        ],
+        [
+          112,
+          612,
+          160,
+          278
+        ],
+        [
+          116,
+          614,
+          160,
+          276
+        ],
+        [
+          122,
+          616,
+          158,
+          274
+        ],
+        [
+          124,
+          616,
+          158,
+          268
+        ],
+        [
+          128,
+          614,
+          158,
+          266
+        ],
+        [
+          130,
+          610,
+          159,
+          270
+        ],
+        [
+          130,
+          606,
+          162,
+          268
+        ],
+        [
+          134,
+          604,
+          162,
+          270
+        ],
+        [
+          136,
+          604,
+          163,
+          272
+        ],
+        [
+          140,
+          604,
+          162,
+          278
+        ],
+        [
+          140,
+          606,
+          164,
+          282
+        ]
+      ],
+      "matte_processing": "motion-compensated alpha stabilization; inward feather, no border",
+      "derived_effect": null,
+      "display_processing": "Mild interior bilateral cleanup and unsharp mask; alpha unchanged",
+      "interpolation": "Bidirectional optical-flow intermediate frames; run uses forward/reverse source-pose cycle to avoid mismatched endpoint silhouettes"
+    },
+    "burp": {
+      "source_in": 11.3,
+      "source_out": 13.45,
+      "fps": 60,
+      "count": 212,
+      "source_bounds": [
+        [
+          96,
+          602,
+          164,
+          270
+        ],
+        [
+          94,
+          602,
+          166,
+          270
+        ],
+        [
+          94,
+          600,
+          164,
+          270
+        ],
+        [
+          94,
+          602,
+          164,
+          268
+        ],
+        [
+          96,
+          604,
+          162,
+          266
+        ],
+        [
+          92,
+          600,
+          164,
+          270
+        ],
+        [
+          92,
+          600,
+          164,
+          270
+        ],
+        [
+          92,
+          600,
+          164,
+          270
+        ],
+        [
+          92,
+          598,
+          164,
+          272
+        ],
+        [
+          90,
+          598,
+          166,
+          272
+        ],
+        [
+          92,
+          598,
+          164,
+          272
+        ],
+        [
+          92,
+          598,
+          164,
+          274
+        ],
+        [
+          92,
+          598,
+          164,
+          274
+        ],
+        [
+          92,
+          600,
+          164,
+          272
+        ],
+        [
+          92,
+          602,
+          164,
+          268
+        ],
+        [
+          92,
+          602,
+          164,
+          268
+        ],
+        [
+          92,
+          602,
+          164,
+          268
+        ],
+        [
+          92,
+          604,
+          164,
+          268
+        ],
+        [
+          94,
+          604,
+          162,
+          266
+        ],
+        [
+          94,
+          606,
+          162,
+          266
+        ],
+        [
+          96,
+          606,
+          162,
+          266
+        ],
+        [
+          96,
+          606,
+          162,
+          268
+        ],
+        [
+          96,
+          608,
+          162,
+          266
+        ],
+        [
+          96,
+          608,
+          162,
+          266
+        ],
+        [
+          94,
+          608,
+          164,
+          266
+        ],
+        [
+          94,
+          606,
+          162,
+          268
+        ],
+        [
+          94,
+          606,
+          162,
+          268
+        ],
+        [
+          94,
+          606,
+          162,
+          268
+        ],
+        [
+          94,
+          606,
+          162,
+          268
+        ],
+        [
+          94,
+          606,
+          162,
+          268
+        ],
+        [
+          94,
+          607,
+          162,
+          267
+        ],
+        [
+          94,
+          606,
+          162,
+          268
+        ],
+        [
+          94,
+          610,
+          160,
+          264
+        ],
+        [
+          94,
+          610,
+          160,
+          264
+        ],
+        [
+          94,
+          610,
+          160,
+          264
+        ],
+        [
+          92,
+          606,
+          162,
+          268
+        ],
+        [
+          90,
+          602,
+          164,
+          272
+        ],
+        [
+          90,
+          596,
+          164,
+          278
+        ],
+        [
+          88,
+          594,
+          166,
+          280
+        ],
+        [
+          88,
+          594,
+          164,
+          280
+        ],
+        [
+          88,
+          596,
+          164,
+          278
+        ],
+        [
+          88,
+          596,
+          164,
+          278
+        ],
+        [
+          88,
+          598,
+          164,
+          274
+        ],
+        [
+          90,
+          600,
+          164,
+          274
+        ],
+        [
+          92,
+          604,
+          162,
+          270
+        ],
+        [
+          92,
+          606,
+          162,
+          268
+        ],
+        [
+          92,
+          606,
+          160,
+          268
+        ],
+        [
+          90,
+          606,
+          162,
+          268
+        ],
+        [
+          90,
+          606,
+          162,
+          266
+        ],
+        [
+          88,
+          604,
+          164,
+          268
+        ],
+        [
+          86,
+          604,
+          164,
+          268
+        ],
+        [
+          86,
+          602,
+          162,
+          270
+        ],
+        [
+          86,
+          602,
+          162,
+          270
+        ],
+        [
+          86,
+          603,
+          162,
+          269
+        ],
+        [
+          86,
+          604,
+          162,
+          268
+        ],
+        [
+          86,
+          604,
+          162,
+          268
+        ],
+        [
+          86,
+          604,
+          162,
+          268
+        ],
+        [
+          86,
+          604,
+          162,
+          267
+        ],
+        [
+          86,
+          604,
+          162,
+          267
+        ],
+        [
+          86,
+          604,
+          162,
+          268
+        ],
+        [
+          86,
+          604,
+          160,
+          268
+        ],
+        [
+          85,
+          604,
+          163,
+          268
+        ],
+        [
+          86,
+          604,
+          162,
+          268
+        ],
+        [
+          82,
+          602,
+          166,
+          270
+        ],
+        [
+          82,
+          600,
+          164,
+          270
+        ]
+      ],
+      "matte_processing": "motion-compensated alpha stabilization; inward feather, no border",
+      "derived_effect": "Actual filmed burp retimed with bidirectional optical flow; subtle source-pixel breath and recoil, feet anchored",
+      "time_mapping_seconds": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.5,
+          0.32
+        ],
+        [
+          1.5,
+          0.7
+        ],
+        [
+          2.28,
+          1.12
+        ],
+        [
+          2.45,
+          1.2
+        ],
+        [
+          2.72,
+          1.48
+        ],
+        [
+          3.527,
+          2.1333333333333333
+        ]
+      ]
+    }
+  },
+  "audio": {
+    "ask": {
+      "source_file": "11月30日.mp3",
+      "source_sha256": "02956acaecef9c18cac59731e5b3b72aa18b9be5c0c9d6e1a0525a7d9e17b461",
+      "duration": 1.8546938775510204,
+      "pcm_sha256": "ddeb542c3b053964287ef81a8d36b769dfac911aa60892f7c3e01f0572ee9df7",
+      "processing": "Decoded full MP3 to mono 44100Hz PCM; original pitch and speed"
+    },
+    "eat": {
+      "source_in": 8.8,
+      "source_out": 9.15,
+      "gain": 1.0,
+      "processing": "Source PCM crop, original pitch and speed; fixed gain where stated"
+    },
+    "chew": {
+      "source_in": 9.0,
+      "source_out": 10.0,
+      "gain": 8.0,
+      "processing": "Source PCM crop, original pitch and speed; fixed gain where stated"
+    },
+    "burp": {
+      "source_file": "11月30日(5).mp3",
+      "source_sha256": "66b156e093810404ccd500409468238ef3d35a63cbb04c8eff8f874a1a8f8b4e",
+      "duration": 3.526530612244898,
+      "pcm_sha256": "6a137bec49b5bf76681ba97fa9de3535ff509a8e56ad9e17f54b17ac160d6a78",
+      "processing": "Existing burp-period chewing soundtrack plus user burp at offset 0; common gain 1.000000"
+    },
+    "laugh": {
+      "source_file": "11月30日(4).mp3",
+      "source_sha256": "363821e2c16f74eb097a4829abd487e0771da838a7f296f6aa1d76180ebf00ca",
+      "duration": 3.526530612244898,
+      "pcm_sha256": "a614143c8436bf89b8dcedf3f635f447db428313f31e2cf3a350d8a53eaf4c1a",
+      "processing": "Decoded full MP3 to mono 44100Hz PCM; original pitch and speed"
+    },
+    "steps": {
+      "source_file": "11月30日(6).mp3",
+      "source_sha256": "76942f09c00f0abcd775e5f67ba6ab169f84254292caf6ac9b7edb1a949a91fc",
+      "duration": 2.3510204081632655,
+      "pcm_sha256": "e7ddc3aba93587c599fdc6e6affc86962d22b3da8434f0c7c083d110d669d6b4",
+      "processing": "Decoded full MP3 to mono 44100Hz PCM; original pitch and speed"
+    },
+    "return": {
+      "source_file": "11月30日(1).mp3",
+      "source_sha256": "5fc4f3e1c08bd6fce87be4828042943db35159e5cc8635293c119b54881bcb85",
+      "duration": 2.246530612244898,
+      "pcm_sha256": "8719512c0ba610db4befb7078cade9bbcff44c8e8e1710bdddae5fb9f56f3f4b",
+      "processing": "Decoded full MP3 to mono 44100Hz PCM; original pitch and speed"
+    },
+    "depart": {
+      "source_file": "11月30日(2).mp3",
+      "source_sha256": "08ac870c620dbdfddbf65e378fe790b605da419e872ac8b6a08d5f211d01fe79",
+      "duration": 1.4889795918367348,
+      "pcm_sha256": "2bf7fc32d961fbb9d8b2fc95df242e6f08e5caff8d4e77e1e784e11c5e462739",
+      "processing": "Decoded full MP3 to mono 44100Hz PCM; original pitch and speed"
+    }
+  }
+}

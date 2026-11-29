@@ -1,0 +1,20 @@
+name: 问题反馈
+description: 报告文件指认、动作或声音问题
+body:
+  - type: input
+    id: version
+    attributes:
+      label: 软件版本与 Windows 版本
+    validations:
+      required: true
+  - type: input
+    id: display
+    attributes:
+      label: 屏幕数量、分辨率与缩放
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤、预期与实际结果
+      description: 请勿附上私人文件或敏感路径。
+    validations:
+      required: true
